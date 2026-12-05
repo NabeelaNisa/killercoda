@@ -20,6 +20,7 @@ jobs:
       - name: Build and push
         uses: docker/build-push-action@v5
         with:
-          context: .
+          context: ./hello-gkc
+          file: ./hello-gkc/Dockerfile
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/killinginage:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/killingcoda:latest
