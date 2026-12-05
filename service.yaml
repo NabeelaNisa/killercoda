@@ -3,7 +3,7 @@ kind: Service
 metadata:
   name: web-app-service
 spec:
-  type: ClusterIP # Change to LoadBalancer for external cloud access, or NodePort for local testing
+  type: NodePort # Change to LoadBalancer for external cloud access, or NodePort for local testing
   selector:
     app: web-app
   ports:
